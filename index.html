@@ -1,45 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ELSHAHAWY STORE</title>
+<html lang="ar" dir="rtl"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الشهاوي ستور</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#111;color:#fff;text-align:center}
-.hero{padding:70px 20px;background:linear-gradient(135deg,#b8860b,#111)}
-h1{font-size:45px;color:#ffd700;letter-spacing:2px}
-p{font-size:20px;line-height:1.8;margin:15px 0}
-.btn{display:inline-block;background:#25d366;color:#fff;padding:16px 35px;margin:10px;border-radius:50px;text-decoration:none;font-size:20px;font-weight:bold}
-.call{background:#ffd700;color:#111}
-.section{padding:45px 20px}
-.card{background:#222;margin:15px auto;padding:25px;border-radius:20px;max-width:500px}
-h2{color:#ffd700;margin-bottom:20px;font-size:32px}
-.footer{padding:25px;background:#000;color:#aaa}
-</style>
-</head>
-<body>
-<div class="hero">
-<h1>ELSHAHAWY STORE</h1>
-<p>Welcome to ELSHAHAWY STORE<br>Quality you can trust, service you deserve</p>
-<a class="btn" href="https://wa.me/201038208907">Chat on WhatsApp</a>
-<a class="btn call" href="tel:01038208907">Call Us</a>
-</div>
-
-<div class="section">
-<h2>Why Choose Us?</h2>
-<div class="card"><h3>✅ Guaranteed Quality</h3><p>We pick the best for our customers</p></div>
-<div class="card"><h3>💰 Best Prices</h3><p>Great value for your money</p></div>
-<div class="card"><h3>🤝 Great Service</h3><p>Our customers always come first</p></div>
-</div>
-
-<div class="section">
-<h2>Contact Us</h2>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}body{background:#0b0b12;color:#fff}
+header{position:sticky;top:0;background:#111827;padding:16px;text-align:center;z-index:9}header h1{color:#facc15}
+.hero{text-align:center;padding:50px 20px;background:linear-gradient(135deg,#111827,#1e3a8a)}.hero h2{font-size:34px}.hero p{color:#ddd;margin-top:10px;font-size:18px}
+.btn{display:inline-block;margin-top:20px;background:#facc15;color:#000;padding:13px 28px;border-radius:30px;text-decoration:none;font-weight:bold}
+h3{text-align:center;font-size:28px;margin:35px 0 20px;color:#facc15}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;padding:0 14px 30px}
+.card{background:#171724;border-radius:18px;overflow:hidden;text-align:center;padding-bottom:14px}.card img{width:100%;height:170px;object-fit:cover}
+.card h4{margin:10px 5px;font-size:15px}.price{color:#facc15;font-weight:bold}
+.buy{display:inline-block;margin-top:9px;background:#22c55e;color:#fff;padding:8px 18px;border-radius:25px;text-decoration:none;font-weight:bold}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:0 14px 20px;text-align:center}.features div{background:#171724;padding:22px;border-radius:16px}.features p{color:#ddd;margin-top:8px}
+.contact{text-align:center;padding:20px}.contact p{font-size:19px;margin:12px}
+footer{text-align:center;padding:26px;background:#111827;color:#ddd}footer b{color:#facc15}
+</style></head><body>
+<header><h1>الشهاوي ستور</h1></header>
+<section class="hero"><h2>اهلا بيك في الشهاوي ستور</h2><p>اكبر تشكيلة موبايلات واجهزة بافضل الاسعار</p><a class="btn" href="#p">شوف الاجهزة</a></section>
+<h3 id="p">جميع الاجهزة</h3><section class="grid" id="g"></section>
+<h3>ليه تشتري مننا؟</h3>
+<section class="features">
+<div>💰<br><b>افضل الاسعار</b><p>احسن قيمة لفلوسك</p></div>
+<div>🤝<br><b>خدمة ممتازة</b><p>زباينا دايما في الاول</p></div>
+<div>🚚<br><b>توصيل سريع</b><p>نوصل لحد باب البيت</p></div>
+<div>🛡️<br><b>ضمان معتمد</b><p>ضمان على كل الاجهزة</p></div>
+</section>
+<section class="contact">
+<h3>تواصل معانا</h3>
 <p>📱 01038208907</p>
-<p>🕐 Every day from 10 AM to 10 PM</p>
-<a class="btn" href="https://wa.me/201038208907">Order Now on WhatsApp</a>
-</div>
-
-<div class="footer">ELSHAHAWY STORE © 2026</div>
-</body>
-</html>
+<p>🕐 كل يوم من 10 الصبح لحد 10 بالليل</p>
+<a class="buy" href="https://wa.me/201038208907">اطلب دلوقتي على واتساب</a>
+</section>
+<footer><p><b>الشهاوي ستور</b> © 2026</p></footer>
+<script>
+const imgs=["photo-1695048133142-1a20484d2569","photo-1610945415295-d9bbf067e59c","photo-1592750475338-74cb14b21085","photo-1511707171634-5f897ff02aa9","photo-1598327105666-5b89351aff97","photo-1580910051074-3eb694886505","photo-1601784551446-20c9e07cdbdb","photo-1616348436168-de43ad0db179","photo-1565849904461-04a58ad377e0","photo-1605236453806-6ff36851218e"];
+const base="ايفون 16 برو ماكس|ايفون 16 برو|ايفون 16|ايفون 15 برو ماكس|ايفون 15|ايفون 14|ايفون 13|ايفون 12|ايفون 11|سامسونج S24 الترا|سامسونج S24|سامسونج S23 الترا|سامسونج Z Fold 6|سامسونج Z Flip 6|سامسونج A55|سامسونج A35|سامسونج A15|شاومي 14 الترا|شاومي 14|ريدمي نوت 13 برو|ريدمي نوت 13|بوكو X6 برو|اوبو رينو 12 برو|اوبو رينو 12|اوبو A98|ريلمي 12 برو بلس|ريلمي 12 برو|ريلمي C67|فيفو V30 برو|فيفو V30|هونر ماجيك 6 برو|هونر 200|هونر X9b|انفينكس نوت 40 برو|انفينكس هوت 40|تكنو كامون 30|تكنو سبارك 20|هواوي Pura 70|نوكيا G42|ايباد برو|ايباد اير|سامسونج تاب S9|ماك بوك برو|ماك بوك اير|ساعة ابل الترا|ساعة ابل 9|ساعة سامسونج 6|ايربودز برو|ايربودز ماكس|سماعات سوني".split("|");
+const sizes=["128 جيجا","256 جيجا","512 جيجا","1 تيرا"];
+const colors=["اسود 🖤","ابيض 🤍","ازرق 💙"];
+const rams=["4 رام","6 رام","8 رام","12 رام"];
+let html="",i=0;
+base.forEach((n,b)=>{sizes.forEach((s,j)=>{colors.forEach((c,k)=>{rams.forEach((r,m)=>{
+let price=5999+((b*1737)%65000)+(j*3000)+(k*499)+(m*1000);
+html+=`<div class="card"><img loading="lazy" src="https://images.unsplash.com/${imgs[i%imgs.length]}?w=600&auto=format&fit=crop"><h4>${n}<br>${s} - ${r}<br>${c}</h4><div class="price">${price.toLocaleString()} جنيه</div><a class="buy" href="https://wa.me/201038208907">اطلب الان</a></div>`;i++;
+})})})});
+g.innerHTML=html;
+</script></body></html>
