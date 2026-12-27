@@ -13,7 +13,8 @@ h3{text-align:center;font-size:28px;margin:35px 0 20px;color:#facc15}
 .card h4{margin:10px 5px;font-size:15px}.price{color:#facc15;font-weight:bold}
 .buy{display:inline-block;margin-top:9px;background:#22c55e;color:#fff;padding:8px 18px;border-radius:25px;text-decoration:none;font-weight:bold}
 .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;padding:0 14px 20px;text-align:center}.features div{background:#171724;padding:22px;border-radius:16px}.features p{color:#ddd;margin-top:8px}
-.contact{text-align:center;padding:20px}.contact p{font-size:19px;margin:12px}
+.contact{text-align:center;padding:20px 14px}.contact p{font-size:19px;margin:14px;line-height:1.8}
+.branch{background:#171724;border:2px solid #facc15;border-radius:18px;padding:20px;margin:14px auto;max-width:500px}
 footer{text-align:center;padding:26px;background:#111827;color:#ddd}footer b{color:#facc15}
 </style></head><body>
 <header><h1>الشهاوي ستور</h1></header>
@@ -27,22 +28,18 @@ footer{text-align:center;padding:26px;background:#111827;color:#ddd}footer b{col
 <div>🛡️<br><b>ضمان معتمد</b><p>ضمان على كل الاجهزة</p></div>
 </section>
 <section class="contact">
-<h3>تواصل معانا</h3>
+<h3>فروعنا 💁🏻‍♂️</h3>
+<p>تقدر تنورنا في اي فرع</p>
+<div class="branch"><p>📍 <b>الفرع الاول</b><br>كفر الشيخ - حي الشريف - دسوق<br>امام فرع اورنج</p></div>
+<div class="branch"><p>📍 <b>الفرع الثاني</b><br>كفر الشيخ - شارع الجيش<br>امام البنك الاهلي الزراعي - عمارة الاوقاف</p></div>
+<p>🚘 ومتاح شحن جميع محافظات مصر</p>
 <p>📱 01038208907</p>
-<p>🕐 كل يوم من 10 الصبح لحد 10 بالليل</p>
 <a class="buy" href="https://wa.me/201038208907">اطلب دلوقتي على واتساب</a>
 </section>
-<footer><p><b>الشهاوي ستور</b> © 2026</p></footer>
+<footer><p><b>Al-Shahawy Store 😍🇪🇬</b></p><p>سنتر نادر مصطفى السيد 🤍</p><p>© 2026</p></footer>
 <script>
-const imgs=["photo-1695048133142-1a20484d2569","photo-1610945415295-d9bbf067e59c","photo-1592750475338-74cb14b21085","photo-1511707171634-5f897ff02aa9","photo-1598327105666-5b89351aff97","photo-1580910051074-3eb694886505","photo-1601784551446-20c9e07cdbdb","photo-1616348436168-de43ad0db179","photo-1565849904461-04a58ad377e0","photo-1605236453806-6ff36851218e"];
-const base="ايفون 16 برو ماكس|ايفون 16 برو|ايفون 16|ايفون 15 برو ماكس|ايفون 15|ايفون 14|ايفون 13|ايفون 12|ايفون 11|سامسونج S24 الترا|سامسونج S24|سامسونج S23 الترا|سامسونج Z Fold 6|سامسونج Z Flip 6|سامسونج A55|سامسونج A35|سامسونج A15|شاومي 14 الترا|شاومي 14|ريدمي نوت 13 برو|ريدمي نوت 13|بوكو X6 برو|اوبو رينو 12 برو|اوبو رينو 12|اوبو A98|ريلمي 12 برو بلس|ريلمي 12 برو|ريلمي C67|فيفو V30 برو|فيفو V30|هونر ماجيك 6 برو|هونر 200|هونر X9b|انفينكس نوت 40 برو|انفينكس هوت 40|تكنو كامون 30|تكنو سبارك 20|هواوي Pura 70|نوكيا G42|ايباد برو|ايباد اير|سامسونج تاب S9|ماك بوك برو|ماك بوك اير|ساعة ابل الترا|ساعة ابل 9|ساعة سامسونج 6|ايربودز برو|ايربودز ماكس|سماعات سوني".split("|");
-const sizes=["128 جيجا","256 جيجا","512 جيجا","1 تيرا"];
-const colors=["اسود 🖤","ابيض 🤍","ازرق 💙"];
-const rams=["4 رام","6 رام","8 رام","12 رام"];
-let html="",i=0;
-base.forEach((n,b)=>{sizes.forEach((s,j)=>{colors.forEach((c,k)=>{rams.forEach((r,m)=>{
-let price=5999+((b*1737)%65000)+(j*3000)+(k*499)+(m*1000);
-html+=`<div class="card"><img loading="lazy" src="https://images.unsplash.com/${imgs[i%imgs.length]}?w=600&auto=format&fit=crop"><h4>${n}<br>${s} - ${r}<br>${c}</h4><div class="price">${price.toLocaleString()} جنيه</div><a class="buy" href="https://wa.me/201038208907">اطلب الان</a></div>`;i++;
-})})})});
-g.innerHTML=html;
+const imgs=["photo-1695048133142-1a20484d2569","photo-1610945415295-d9bbf067e59c","photo-1592750475338-74cb14b21085","photo-1511707171634-5f897ff02aa9","photo-1598327105666-5b89351aff97","photo-1580910051074-3eb694886505","photo-1601784551446-20c9e07cdbdb","photo-1616348436168-de43ad0db179","photo-1565849904461-04a58ad377e0","photo-1605236453806-6ff36851218e","photo-1544244015-0df4b3ffc6b0","photo-1546868871-7041f2a55e12"];
+const names="ايفون 16 برو ماكس|ايفون 16 برو|ايفون 16 بلس|ايفون 16|ايفون 15 برو ماكس|ايفون 15 برو|ايفون 15 بلس|ايفون 15|ايفون 14 برو ماكس|ايفون 14 برو|ايفون 14 بلس|ايفون 14|ايفون 13 برو ماكس|ايفون 13 برو|ايفون 13|ايفون 12 برو ماكس|ايفون 12|ايفون 11 برو ماكس|ايفون 11|ايفون XR|ايفون SE|سامسونج S24 الترا|سامسونج S24 بلس|سامسونج S24|سامسونج S23 الترا|سامسونج S23 بلس|سامسونج S23|سامسونج S22 الترا|سامسونج Z Fold 6|سامسونج Z Flip 6|سامسونج Z Fold 5|سامسونج Z Flip 5|سامسونج A55|سامسونج A54|سامسونج A35|سامسونج A34|سامسونج A25|سامسونج A24|سامسونج A15|سامسونج A14|سامسونج A05s|سامسونج A05|شاومي 14 الترا|شاومي 14 برو|شاومي 14|شاومي 13T برو|شاومي 13T|ريدمي نوت 13 برو بلس|ريدمي نوت 13 برو|ريدمي نوت 13|ريدمي 13C|ريدمي 12|بوكو F6 برو|بوكو F6|بوكو X6 برو|بوكو X6|بوكو M6 برو|اوبو فايند X7|اوبو رينو 12 برو|اوبو رينو 12|اوبو رينو 11 برو|اوبو رينو 11|اوبو A98|اوبو A78|اوبو A58|اوبو A38|ريلمي GT 6|ريلمي 12 برو بلس|ريلمي 12 برو|ريلمي 12|ريلمي 11 برو بلس|ريلمي 11 برو|ريلمي C67|ريلمي C55|ريلمي C53|فيفو X100 برو|فيفو V30 برو|فيفو V30|فيفو V29|فيفو Y36|فيفو Y27|فيفو Y17s|هونر ماجيك 6 برو|هونر ماجيك 6|هونر 200 برو|هونر 200|هونر X9b|هونر X8b|هونر X7b|انفينكس نوت 40 برو|انفينكس نوت 40|انفينكس زيرو 30|انفينكس هوت 40 برو|انفينكس هوت 40|انفينكس سمارت 8|تكنو كامون 30 برو|تكنو كامون 30|تكنو سبارك 20 برو|تكنو سبارك 20|تكنو بوب 8|هواوي بورا 70 برو|هواوي نوفا 12|نوكيا G42|نوكيا C32".split("|");
+const prices=[72999,64999,54999,49999,58999,52999,47999,44999,49999,45999,39999,37999,42999,38999,31999,35999,25999,27999,19999,14999,21999,58999,44999,39999,47999,37999,34999,39999,79999,44999,69999,39999,19999,17999,14999,13999,11999,10999,8499,7499,6499,5999,49999,39999,34999,27999,22999,17999,14999,11999,6999,7499,24999,19999,16999,13999,11999,39999,24999,18999,21999,16999,12999,9999,7999,6499,32999,19999,15999,12999,19999,17999,9499,8499,7499,44999,22999,17999,15999,9999,8499,6999,39999,32999,24999,19999,14999,12999,9999,13999,10999,14999,8999,7499,5499,13999,10999,9999,6499,44999,24999,7999,5999];
+g.innerHTML=names.map((n,i)=>`<div class="card"><img loading="lazy" src="https://images.unsplash.com/${imgs[i%imgs.length]}?w=600&auto=format&fit=crop"><h4>${n}</h4><div class="price">${prices[i].toLocaleString()} جنيه</div><a class="buy" href="https://wa.me/201038208907?text=${encodeURIComponent('عايز اطلب '+n)}">اطلب الان</a></div>`).join("");
 </script></body></html>
